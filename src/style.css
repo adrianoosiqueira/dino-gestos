@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef0e8; color: #2e3c31; font-family: system-ui, sans-serif; }
+main { max-width: 1100px; margin: auto; padding: 40px 32px; }
+header { margin-bottom: 28px; }
+.etiqueta { color: #657956; font-size: 11px; letter-spacing: .2em; font-weight: 800; }
+h1 { margin: 8px 0; font-size: clamp(28px, 4vw, 44px); letter-spacing: -.05em; }
+h1 small { font-size: 13px; letter-spacing: 0; background: #dce4cf; padding: 6px 10px; border-radius: 6px; vertical-align: middle; margin-left: 14px; }
+header p, footer { color: #6b7566; font-size: 14px; line-height: 1.8; }
+.jogo { overflow: hidden; border: 1px solid #d5dccb; border-radius: 14px; background: #fafbf7; }
+#jogo { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 20px; border-top: 1px solid #e0e5d7; font-size: 13px; }
+button { border: 0; border-radius: 7px; background: #374e36; color: white; font: inherit; font-size: 13px; padding: 11px 15px; cursor: pointer; touch-action: none; user-select: none; }
+button:hover { background: #526c48; }
+button:active { transform: translateY(1px); }
+button:disabled { opacity: .5; cursor: wait; }
+button:focus-visible { outline: 3px solid #a7bc85; outline-offset: 3px; }
+#status { min-height: 20px; font-size: 13px; color: #657956; }
+.controles { display: flex; flex-wrap: wrap; gap: 16px; margin: 24px 0; align-items: flex-start; }
+.camera { flex: 0 0 160px; font-size: 11px; color: #6b7566; }
+.camera video, .camera canvas { display: block; width: 160px; height: 120px; background: #dae0d1; border-radius: 8px; margin-bottom: 7px; }
+video { transform: scaleX(-1); }
+#treino { flex: 1; min-width: 250px; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+#treino p { font-size: 12px; margin: 7px 0 12px; color: #6b7566; }
+.botoes { display: flex; gap: 6px; flex-wrap: wrap; }
+.botoes span { opacity: .65; margin-left: 6px; }
+.secundario { color: #465c3e; background: #dce4d3; padding: 7px 11px; }
+footer { font-size: 12px; border-top: 1px solid #d5dccb; padding-top: 16px; }
+@media (min-width: 851px) { main { width: calc(100% - 250px); margin-left: 0; } }
+@media (max-width: 850px) { main { padding: 24px 16px; } .lil-gui.root { position: relative; margin: 0 16px 24px auto; } }

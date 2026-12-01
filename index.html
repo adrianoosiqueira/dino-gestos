@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Dino — Controle por gestos</title></head>
+<body><main>
+<header><span class="etiqueta">WEBCAM ARCADE</span><h1>Dino por gestos <small>2D</small></h1><p>Escolha seus dois gestos: um para pular e outro para agachar.</p></header>
+<section class="jogo"><canvas id="jogo" aria-label="Jogo de dinossauro com cactos e pássaros"></canvas><div class="barra"><span id="situacao">Pronto para jogar</span><button id="jogar">Jogar / Reiniciar</button></div></section>
+<p id="status" role="status">Preparando câmera…</p>
+<section class="controles">
+<div class="camera"><video id="webcam" autoplay playsinline muted></video><span>Webcam</span></div>
+<div class="camera"><canvas id="canvas-mascara"></canvas><span>Máscara PDI • ajuste a cor no painel</span></div>
+<div id="treino"><h2>1. Escolha e treine dois gestos</h2><p>Use dois gestos diferentes, à sua escolha. Segure cada botão por cerca de 1–2 segundos, até coletar 12 exemplos.</p>
+<div class="botoes"><button data-classe="0" disabled>Meu gesto · Pular <span id="n0">0</span></button><button data-classe="1" disabled>Meu gesto · Agachar <span id="n1">0</span></button></div>
+<p>Gesto: <strong id="gesto">—</strong></p><button id="limpar" class="secundario" disabled>Limpar treino</button></div>
+</section><footer>2. Clique em Jogar. O gesto de pular repete o salto ao tocar o chão; o de agachar mantém o dinossauro abaixado.<br>Teclado: Espaço / ↑ para pular e ↓ para agachar.</footer>
+</main><script type="module" src="/src/main.js"></script></body></html>
